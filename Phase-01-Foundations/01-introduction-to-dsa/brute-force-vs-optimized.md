@@ -45,3 +45,25 @@ Use a Set to track previously seen elements.
 5. Try to optimize.
 6. Compare complexity.
 7. Test the solution.
+
+
+## Problem: Search for a Target
+
+Input:
+[10, 25, 7, 18, 40]
+
+Target:
+18
+
+Output:
+true
+
+Approach:
+
+1. Traverse the array.
+2. Compare each element with the target.
+3. If a match is found, return true.
+4. If no match is found after traversal, return false.
+
+A single loop is sufficient because each element
+is compared with only one target.
