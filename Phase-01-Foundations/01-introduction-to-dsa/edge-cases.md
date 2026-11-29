@@ -42,6 +42,14 @@ Negative Elements:
 [-8, -3, -10, -1]
 Output: -1
 
+
+| Test Case        | Array                 | Expected Output |
+| ---------------- | --------------------- | --------------: |
+| Normal           | `[8, 3, 12, 1, 6]`  |           `1` |
+| All same         | `[5, 5, 5, 5]`      |           `5` |
+| Zero present     | `[5, 0, 3, 2]`      |           `0` |
+| Negative numbers | `[-8, -3, -10, -1]` |         `-10` |
+
 ## Important
 
 Always consider edge cases according to the
