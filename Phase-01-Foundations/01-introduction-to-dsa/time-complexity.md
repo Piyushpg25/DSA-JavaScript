@@ -88,3 +88,73 @@ Time Complexity: O(n²)
 ## What I Learned
 
 I learned how to identify O(1), O(n), and O(n²) by analyzing JavaScript code and counting loop iterations.
+
+
+## 6. O(2ⁿ) – Exponential Time
+
+The number of operations doubles when the input size increases by one.
+
+Example:
+
+```javascript
+function exponential(n) {
+    for (let i = 0; i < 2 ** n; i++) {
+        console.log(i);
+    }
+}
+```
+
+Time Complexity: O(2ⁿ)
+
+## 7. Best, Average and Worst Case
+
+These cases describe how an algorithm performs for different inputs.
+
+### Best Case
+
+The minimum number of operations required.
+
+Example: Searching for an element at the first position.
+
+Linear Search: O(1)
+
+### Average Case
+
+The expected number of operations for a typical input.
+
+Linear Search: O(n)
+
+### Worst Case
+
+The maximum number of operations required.
+
+Example: Element is at the last position or does not exist.
+
+Linear Search: O(n)
+
+## 8. Complexity Comparison
+
+From faster to slower:
+
+1. O(1) – Constant
+2. O(log n) – Logarithmic
+3. O(n) – Linear
+4. O(n log n) – Linearithmic
+5. O(n²) – Quadratic
+6. O(2ⁿ) – Exponential
+
+## 9. Binary Search
+
+Binary Search repeatedly divides a sorted array into half.
+
+Important condition: The array must be sorted.
+
+Time Complexity: O(log n)
+
+## 10. Merge Sort
+
+Merge Sort uses the Divide and Conquer approach.
+
+It divides an array into smaller parts and merges them in sorted order.
+
+Time Complexity: O(n log n)

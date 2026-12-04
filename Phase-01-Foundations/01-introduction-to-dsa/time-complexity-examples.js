@@ -36,3 +36,66 @@ for (let i = 0; i < arr3.length; i++) {
 
 // Total operations = 5 × 5 = 25
 // Time Complexity: O(n²)
+
+// ===================================
+// 4. O(log n) - Binary Search
+// ===================================
+
+function binarySearch(arr, target) {
+    let left = 0;
+    let right = arr.length - 1;
+
+    while (left <= right) {
+        let mid = Math.floor((left + right) / 2);
+
+        if (arr[mid] === target) {
+            return mid;
+        }
+
+        if (arr[mid] < target) {
+            left = mid + 1;
+        } else {
+            right = mid - 1;
+        }
+    }
+
+    return -1;
+}
+
+console.log(binarySearch([10, 20, 30, 40, 50], 40));
+
+// Time Complexity: O(log n)
+
+
+// ===================================
+// 5. O(2^n) - Exponential
+// ===================================
+
+function exponential(n) {
+    for (let i = 0; i < 2 ** n; i++) {
+        console.log(i);
+    }
+}
+
+// Time Complexity: O(2^n)
+
+
+// ===================================
+// 6. Linear Search
+// ===================================
+
+function linearSearch(arr, target) {
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === target) {
+            return i;
+        }
+    }
+
+    return -1;
+}
+
+console.log(linearSearch([5, 10, 15, 20, 25], 25));
+
+// Best Case: O(1)
+// Average Case: O(n)
+// Worst Case: O(n)
