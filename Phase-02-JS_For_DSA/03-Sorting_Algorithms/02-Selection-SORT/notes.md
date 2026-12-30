@@ -1,4 +1,3 @@
-
 # Selection Sort
 
 ## 1. What is Selection Sort?
